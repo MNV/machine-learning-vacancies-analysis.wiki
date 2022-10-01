@@ -1,1 +1,1 @@
-Welcome to the machine-learning-vacancies-analysis wiki!
+Описание хода работ по проекту "Анализ вакансий с использованием машинного обучения"
